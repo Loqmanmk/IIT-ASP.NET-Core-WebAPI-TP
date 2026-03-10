@@ -1,6 +1,12 @@
-@FirstAPI_HostAddress = http://localhost:5171
+@rootURl = http://localhost:5171
 
-GET {{FirstAPI_HostAddress}}/weatherforecast/
+GET {{rootURl}}/weatherforecast/
 Accept: application/json
 
 ###
+GET {{rootURl}}/api/book
+Accept: application/json
+
+###
+GET {{rootURl}}/api/book/3
+Accept: application/json
